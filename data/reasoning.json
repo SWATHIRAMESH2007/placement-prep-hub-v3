@@ -1,0 +1,253 @@
+[
+  {
+    "question":"Find the next number: 2, 6, 12, 20, 30, ?",
+    "options":["40","42","44","46"],
+    "answer":"42"
+  },
+  {
+    "question":"If CAT is coded as DBU, DOG is coded as?",
+    "options":["EPH","EPI","FPH","EOH"],
+    "answer":"EPH"
+  },
+  {
+    "question":"Pointing to a woman, Raj said, 'She is the daughter of my mother's only son.' Who is the woman?",
+    "options":["Sister","Daughter","Mother","Niece"],
+    "answer":"Daughter"
+  },
+  {
+    "question":"A person walks 10 m North, then 10 m East. Which direction is he from the starting point?",
+    "options":["North-East","North-West","South-East","South-West"],
+    "answer":"North-East"
+  },
+  {
+    "question":"Find the odd one out.",
+    "options":["Square","Rectangle","Triangle","Circle"],
+    "answer":"Triangle"
+  },
+  {
+    "question":"Find the next number: 3, 9, 27, 81, ?",
+    "options":["162","243","324","729"],
+    "answer":"243"
+  },
+  {
+    "question":"If PEN = 35 and BOOK = 41, then NOTE = ?",
+    "options":["54","58","60","62"],
+    "answer":"58"
+  },
+  {
+    "question":"Mohan is taller than Ravi but shorter than Arun. Who is tallest?",
+    "options":["Mohan","Ravi","Arun","Cannot determine"],
+    "answer":"Arun"
+  },
+  {
+    "question":"If South-East becomes North, North-East becomes West, then South becomes?",
+    "options":["East","West","North","South"],
+    "answer":"East"
+  },
+  {
+    "question":"Find the missing number: 5, 10, 20, 40, ?",
+    "options":["60","70","80","90"],
+    "answer":"80"
+  },
+  {
+    "question":"Which word does not belong?",
+    "options":["Rose","Lily","Lotus","Carrot"],
+    "answer":"Carrot"
+  },
+  {
+    "question":"If A=1, B=2, C=3, then BAD=?",
+    "options":["7","8","9","10"],
+    "answer":"7"
+  },
+  {
+    "question":"A is brother of B. B is sister of C. C is father of D. How is A related to D?",
+    "options":["Uncle","Father","Brother","Grandfather"],
+    "answer":"Uncle"
+  },
+  {
+    "question":"Find the next letter: A, C, F, J, O, ?",
+    "options":["S","T","U","V"],
+    "answer":"U"
+  },
+  {
+    "question":"Find the next number: 1, 4, 9, 16, 25, ?",
+    "options":["30","35","36","49"],
+    "answer":"36"
+  },
+  {
+    "question":"Which number replaces '?': 8, 16, 32, 64, ?",
+    "options":["96","112","128","144"],
+    "answer":"128"
+  },
+  {
+    "question":"If TABLE is coded as UBCMF, then CHAIR is coded as?",
+    "options":["DIBJS","DIBJR","EIBJS","EJCJS"],
+    "answer":"DIBJS"
+  },
+  {
+    "question":"If yesterday was Monday, what day will be after tomorrow?",
+    "options":["Wednesday","Thursday","Friday","Saturday"],
+    "answer":"Thursday"
+  },
+  {
+    "question":"Find the odd one out.",
+    "options":["Tiger","Lion","Elephant","Leopard"],
+    "answer":"Elephant"
+  },
+  {
+    "question":"Find the next number: 7, 14, 28, 56, ?",
+    "options":["84","98","112","120"],
+    "answer":"112"
+  },
+  {
+    "question":"In a row of 40 students, Riya is 12th from the left. What is her position from the right?",
+    "options":["27","28","29","30"],
+    "answer":"29"
+  },
+  {
+    "question":"Which word is different?",
+    "options":["Apple","Mango","Banana","Potato"],
+    "answer":"Potato"
+  },
+  {
+    "question":"Find the missing number: 11, 22, 44, 88, ?",
+    "options":["132","144","166","176"],
+    "answer":"176"
+  },
+  {
+    "question":"If all cats are animals and some animals are dogs, which conclusion is true?",
+    "options":["All dogs are cats","Some dogs are cats","Cats are animals","No dog is an animal"],
+    "answer":"Cats are animals"
+  },
+  {
+    "question":"Find the next letter: Z, X, U, Q, ?",
+    "options":["L","M","N","O"],
+    "answer":"L"
+  }
+  ,
+{
+  "question":"Find the next number: 13, 26, 52, 104, ?",
+  "options":["156","182","208","216"],
+  "answer":"208"
+},
+{
+  "question":"If LIGHT is coded as MJHIU, then HOUSE is coded as?",
+  "options":["IPVTF","IPWTF","JPVTF","IPUTF"],
+  "answer":"IPVTF"
+},
+{
+  "question":"A is the father of B. B is the sister of C. C is the mother of D. How is A related to D?",
+  "options":["Father","Grandfather","Uncle","Brother"],
+  "answer":"Grandfather"
+},
+{
+  "question":"Find the odd one out.",
+  "options":["January","March","May","June"],
+  "answer":"June"
+},
+{
+  "question":"A man walks 15m North, then 20m East, then 15m South. Where is he from the starting point?",
+  "options":["20m East","20m West","15m East","15m West"],
+  "answer":"20m East"
+},
+{
+  "question":"Find the next number: 2, 5, 10, 17, 26, ?",
+  "options":["35","37","39","41"],
+  "answer":"37"
+},
+{
+  "question":"Which word is different?",
+  "options":["Doctor","Engineer","Teacher","Hospital"],
+  "answer":"Hospital"
+},
+{
+  "question":"If SKY = 55 and SUN = 54, then STAR = ?",
+  "options":["58","62","66","70"],
+  "answer":"62"
+},
+{
+  "question":"In a row of 50 students, Priya is 18th from the left. What is her position from the right?",
+  "options":["32","33","34","35"],
+  "answer":"33"
+},
+{
+  "question":"Find the next letter: B, E, I, N, T, ?",
+  "options":["Y","Z","A","B"],
+  "answer":"A"
+},
+{
+  "question":"Find the missing number: 4, 9, 16, 25, 36, ?",
+  "options":["45","49","64","81"],
+  "answer":"49"
+},
+{
+  "question":"If FRIEND is coded as GSJFOE, then SMART is coded as?",
+  "options":["TNBSU","TNARU","TNBSV","TMBSU"],
+  "answer":"TNBSU"
+},
+{
+  "question":"Which one does not belong?",
+  "options":["Pen","Pencil","Eraser","Laptop"],
+  "answer":"Laptop"
+},
+{
+  "question":"If yesterday was Thursday, what day will it be 3 days later?",
+  "options":["Saturday","Sunday","Monday","Tuesday"],
+  "answer":"Sunday"
+},
+{
+  "question":"Find the next number: 1, 8, 27, 64, ?",
+  "options":["100","125","144","216"],
+  "answer":"125"
+},
+{
+  "question":"Pointing to a photograph, Rani said, 'He is the son of my grandfather's only son.' Who is he?",
+  "options":["Brother","Father","Cousin","Uncle"],
+  "answer":"Brother"
+},
+{
+  "question":"Find the odd one out.",
+  "options":["Circle","Square","Triangle","Cube"],
+  "answer":"Cube"
+},
+{
+  "question":"A clock shows 3:15. What is the angle between hour and minute hands?",
+  "options":["0°","7.5°","15°","22.5°"],
+  "answer":"7.5°"
+},
+{
+  "question":"Find the next number: 21, 24, 28, 33, 39, ?",
+  "options":["44","45","46","47"],
+  "answer":"46"
+},
+{
+  "question":"If WATER is coded as XBUFS, then APPLE is coded as?",
+  "options":["BQQMF","BPPMF","CQRMF","BQPMF"],
+  "answer":"BQQMF"
+},
+{
+  "question":"A is taller than B, B is taller than C, and C is taller than D. Who is shortest?",
+  "options":["A","B","C","D"],
+  "answer":"D"
+},
+{
+  "question":"Find the missing number: 6, 12, 24, 48, ?",
+  "options":["72","84","96","100"],
+  "answer":"96"
+},
+{
+  "question":"Which word is different?",
+  "options":["Car","Bus","Train","Road"],
+  "answer":"Road"
+},
+{
+  "question":"If NORTH is coded as OPSUI, then SOUTH is coded as?",
+  "options":["TPVUI","TPVUII","TPVUIH","TPVUH"],
+  "answer":"TPVUI"
+},
+{
+  "question":"Find the next letter: A, D, H, M, S, ?",
+  "options":["X","Y","Z","W"],
+  "answer":"Z"
+}
+]

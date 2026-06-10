@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Leaderboard</title>
+
+<style>
+
+body{
+font-family:Arial,sans-serif;
+background:#f4f7fb;
+margin:0;
+}
+
+.navbar{
+background:#1d4ed8;
+color:white;
+padding:18px 30px;
+font-size:24px;
+font-weight:bold;
+}
+
+.container{
+max-width:1000px;
+margin:40px auto;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1{
+text-align:center;
+margin-bottom:25px;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+}
+
+th{
+background:#2563eb;
+color:white;
+padding:15px;
+}
+
+td{
+padding:15px;
+text-align:center;
+border-bottom:1px solid #ddd;
+}
+
+tr:hover{
+background:#f8fafc;
+}
+
+.rank1{
+font-weight:bold;
+color:gold;
+}
+
+.rank2{
+font-weight:bold;
+color:silver;
+}
+
+.rank3{
+font-weight:bold;
+color:#cd7f32;
+}
+
+.buttons{
+margin-top:20px;
+text-align:center;
+}
+
+button{
+padding:12px 20px;
+border:none;
+border-radius:10px;
+background:#2563eb;
+color:white;
+cursor:pointer;
+font-size:16px;
+}
+
+</style>
+</head>
+<body>
+
+<div class="navbar">
+🏆 Placement Prep Hub Leaderboard
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<h1>Top Performers</h1>
+
+<table>
+
+<thead>
+<tr>
+<th>Rank</th>
+<th>Name</th>
+<th>Highest Score</th>
+<th>Tests Taken</th>
+<th>Average Score</th>
+</tr>
+</thead>
+
+<tbody id="leaderboardBody">
+</tbody>
+
+</table>
+
+<div class="buttons">
+
+<button onclick="window.location='dashboard.html'">
+⬅ Dashboard
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+loadLeaderboard();
+
+async function loadLeaderboard(){
+
+const res =
+await fetch("/api/leaderboard");
+
+const users =
+await res.json();
+
+const body =
+document.getElementById(
+"leaderboardBody"
+);
+
+body.innerHTML = "";
+
+users.forEach((user,index)=>{
+
+let rankClass="";
+
+if(index===0)
+rankClass="rank1";
+
+if(index===1)
+rankClass="rank2";
+
+if(index===2)
+rankClass="rank3";
+
+body.innerHTML += `
+<tr>
+<td class="${rankClass}">
+${index+1}
+</td>
+
+<td>
+${user.name}
+</td>
+
+<td>
+${user.highestScore || 0}
+</td>
+
+<td>
+${user.testsTaken || 0}
+</td>
+
+<td>
+${user.averageScore || 0}
+</td>
+</tr>
+`;
+
+});
+
+}
+
+</script>
+
+</body>
+</html>

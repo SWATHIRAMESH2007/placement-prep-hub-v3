@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HR Interview Practice</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f7fb;
+}
+
+.navbar{
+background:#1d4ed8;
+color:white;
+padding:18px 30px;
+font-size:24px;
+font-weight:bold;
+}
+
+.container{
+max-width:1000px;
+margin:30px auto;
+padding:20px;
+}
+
+.header-card{
+background:linear-gradient(135deg,#2563eb,#1e40af);
+color:white;
+padding:30px;
+border-radius:20px;
+margin-bottom:25px;
+}
+
+.header-card h1{
+margin-bottom:10px;
+}
+
+.question-card{
+background:white;
+padding:25px;
+border-radius:18px;
+margin-bottom:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.question-number{
+color:#2563eb;
+font-weight:bold;
+margin-bottom:10px;
+}
+
+.question{
+font-size:20px;
+font-weight:bold;
+margin-bottom:15px;
+}
+
+textarea{
+width:100%;
+height:120px;
+padding:12px;
+border:1px solid #ddd;
+border-radius:10px;
+resize:vertical;
+font-size:15px;
+}
+
+.buttons{
+margin-top:25px;
+display:flex;
+gap:15px;
+flex-wrap:wrap;
+}
+
+button{
+padding:12px 20px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+}
+
+.dashboard-btn{
+background:#2563eb;
+color:white;
+}
+
+.save-btn{
+background:#10b981;
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<script>
+
+const user =
+JSON.parse(
+localStorage.getItem("user")
+);
+
+if(!user){
+
+window.location =
+"login.html";
+
+}
+
+</script>
+
+<div class="navbar">
+🎤 HR Interview Practice
+</div>
+
+<div class="container">
+
+<div class="header-card">
+
+<h1>Interview Preparation</h1>
+
+<p>
+Practice answering common HR interview questions.
+Write your answers and improve your confidence.
+</p>
+
+</div>
+
+<div id="questionsContainer">
+
+Loading questions...
+
+</div>
+
+<div class="buttons">
+
+<button
+class="dashboard-btn"
+onclick="window.location='dashboard.html'">
+⬅ Back to Dashboard
+</button>
+
+<button
+class="save-btn"
+onclick="saveAnswers()">
+💾 Save Practice
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+async function loadQuestions(){
+
+const response =
+await fetch(
+"/api/interview"
+);
+
+const questions =
+await response.json();
+
+const container =
+document.getElementById(
+"questionsContainer"
+);
+
+container.innerHTML = "";
+
+questions.forEach(
+(q,index)=>{
+
+container.innerHTML += `
+<div class="question-card">
+
+<div class="question-number">
+Question ${index+1}
+</div>
+
+<div class="question">
+${q.question || q}
+</div>
+
+<textarea
+placeholder="Type your answer here..."
+id="answer${index}">
+</textarea>
+
+</div>
+`;
+
+});
+
+}
+
+function saveAnswers(){
+
+let answers = [];
+
+document
+.querySelectorAll("textarea")
+.forEach(area=>{
+
+answers.push(
+area.value
+);
+
+});
+
+localStorage.setItem(
+"interviewAnswers",
+JSON.stringify(answers)
+);
+
+alert(
+"Practice answers saved successfully!"
+);
+
+}
+
+loadQuestions();
+
+</script>
+
+</body>
+</html>

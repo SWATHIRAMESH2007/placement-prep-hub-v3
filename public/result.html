@@ -1,0 +1,164 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Test Result</title>
+
+<style>
+
+body{
+font-family:Arial,sans-serif;
+background:#f4f7fb;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+
+.card{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+text-align:center;
+width:500px;
+}
+
+h1{
+color:#2563eb;
+}
+
+.score{
+font-size:50px;
+font-weight:bold;
+margin:20px 0;
+color:#1d4ed8;
+}
+
+.performance{
+font-size:24px;
+margin:15px 0;
+}
+
+button{
+padding:12px 20px;
+margin:10px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+}
+
+.dashboard-btn{
+background:#2563eb;
+color:white;
+}
+
+.retake-btn{
+background:#10b981;
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<h1>🎉 Test Completed</h1>
+
+<div class="score" id="score">
+0 / 20
+</div>
+
+<h2 id="percentage">
+0%
+</h2>
+
+<div class="performance" id="performance">
+Good
+</div>
+
+<button
+class="dashboard-btn"
+onclick="window.location='dashboard.html'">
+Dashboard
+</button>
+
+<button
+class="retake-btn"
+onclick="history.back()">
+Retake Test
+</button>
+<button
+id="certificateBtn"
+style="display:none;background:#f59e0b;color:white;">
+🏅 Certificate
+</button>
+</div>
+
+<script>
+
+const score =
+localStorage.getItem("lastScore") || 0;
+
+const total = 20;
+
+const percent =
+Math.round(
+(score/total)*100
+);
+
+document.getElementById("score")
+.innerText =
+`${score} / ${total}`;
+
+document.getElementById("percentage")
+.innerText =
+`${percent}%`;
+
+if(percent >= 80){
+
+document.getElementById(
+"certificateBtn"
+).style.display = "inline-block";
+
+document.getElementById(
+"certificateBtn"
+).onclick = () => {
+
+window.location =
+"certificate.html";
+
+};
+
+}
+
+let performance = "";
+
+if(percent >= 90)
+performance = "🏆 Excellent";
+
+else if(percent >= 75)
+performance = "⭐ Very Good";
+
+else if(percent >= 50)
+performance = "👍 Good";
+
+else
+performance = "📚 Needs Practice";
+
+document.getElementById(
+"performance"
+).innerText =
+performance;
+
+</script>
+
+</body>
+</html>
+```

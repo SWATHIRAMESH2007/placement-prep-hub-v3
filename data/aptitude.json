@@ -1,0 +1,253 @@
+[
+  {
+    "question":"A number is increased by 20% and then decreased by 20%. What is the net percentage change?",
+    "options":["0%","4% decrease","4% increase","2% decrease"],
+    "answer":"4% decrease"
+  },
+  {
+    "question":"A shopkeeper gains 25% by selling an item for ₹500. What is the cost price?",
+    "options":["₹400","₹425","₹450","₹475"],
+    "answer":"₹400"
+  },
+  {
+    "question":"The ratio of boys to girls in a class is 3:2. If there are 30 boys, how many girls are there?",
+    "options":["15","20","25","30"],
+    "answer":"20"
+  },
+  {
+    "question":"A can complete a work in 10 days and B in 15 days. In how many days can they complete it together?",
+    "options":["5","6","7","8"],
+    "answer":"6"
+  },
+  {
+    "question":"A train travels 120 km in 2 hours. What is its speed?",
+    "options":["50 km/h","55 km/h","60 km/h","65 km/h"],
+    "answer":"60 km/h"
+  },
+  {
+    "question":"The average of 10, 20, 30, 40 and 50 is?",
+    "options":["25","30","35","40"],
+    "answer":"30"
+  },
+  {
+    "question":"Simple interest on ₹5000 at 10% per annum for 2 years is?",
+    "options":["₹500","₹1000","₹1500","₹2000"],
+    "answer":"₹1000"
+  },
+  {
+    "question":"If 15 men can complete a work in 12 days, how many men are needed to complete it in 6 days?",
+    "options":["20","25","30","35"],
+    "answer":"30"
+  },
+  {
+    "question":"What is 35% of 800?",
+    "options":["260","270","280","290"],
+    "answer":"280"
+  },
+  {
+    "question":"A product marked at ₹1000 is sold at a 10% discount. Selling price is?",
+    "options":["₹850","₹900","₹950","₹1000"],
+    "answer":"₹900"
+  },
+  {
+    "question":"The average age of 5 students is 18 years. What is their total age?",
+    "options":["80","85","90","95"],
+    "answer":"90"
+  },
+  {
+    "question":"A train covers 360 km in 6 hours. Speed is?",
+    "options":["50","55","60","65"],
+    "answer":"60"
+  },
+  {
+    "question":"Compound interest on ₹1000 at 10% for 2 years is?",
+    "options":["₹200","₹210","₹220","₹230"],
+    "answer":"₹210"
+  },
+  {
+    "question":"A can do a work in 20 days. B can do the same work in 30 days. Together they take?",
+    "options":["10","12","15","18"],
+    "answer":"12"
+  },
+  {
+    "question":"The ratio of two numbers is 4:5 and their sum is 81. The larger number is?",
+    "options":["40","45","50","55"],
+    "answer":"45"
+  },
+  {
+    "question":"What is 12.5% of 400?",
+    "options":["40","45","50","55"],
+    "answer":"50"
+  },
+  {
+    "question":"A man buys an article for ₹800 and sells it for ₹920. Profit percentage is?",
+    "options":["10%","12%","15%","20%"],
+    "answer":"15%"
+  },
+  {
+    "question":"The average of first 10 natural numbers is?",
+    "options":["5","5.5","6","6.5"],
+    "answer":"5.5"
+  },
+  {
+    "question":"A car travels at 72 km/h. Distance covered in 2.5 hours is?",
+    "options":["160","170","180","190"],
+    "answer":"180"
+  },
+  {
+    "question":"Simple interest on ₹2000 at 5% for 3 years is?",
+    "options":["₹250","₹300","₹350","₹400"],
+    "answer":"₹300"
+  },
+  {
+    "question":"A is twice as efficient as B. If B takes 20 days, A takes?",
+    "options":["5","10","15","20"],
+    "answer":"10"
+  },
+  {
+    "question":"A sum becomes ₹6600 in 2 years at 10% simple interest. Principal is?",
+    "options":["₹5000","₹5500","₹6000","₹6500"],
+    "answer":"₹5500"
+  },
+  {
+    "question":"The ratio of income to expenditure is 5:4. Savings percentage is?",
+    "options":["10%","20%","25%","30%"],
+    "answer":"20%"
+  },
+  {
+    "question":"A train 120 m long crosses a pole in 6 seconds. Speed is?",
+    "options":["20 m/s","25 m/s","30 m/s","35 m/s"],
+    "answer":"20 m/s"
+  },
+  {
+    "question":"The average of 15 numbers is 24. Their sum is?",
+    "options":["320","340","360","380"],
+    "answer":"360"
+  }
+  ,
+{
+  "question":"What is 45% of 800?",
+  "options":["340","350","360","370"],
+  "answer":"360"
+},
+{
+  "question":"A shopkeeper sells an article at a loss of 10% for ₹540. What is the cost price?",
+  "options":["₹580","₹600","₹620","₹640"],
+  "answer":"₹600"
+},
+{
+  "question":"The ratio of two numbers is 7:9 and their difference is 20. The larger number is?",
+  "options":["80","90","100","110"],
+  "answer":"90"
+},
+{
+  "question":"A can complete a work in 12 days and B in 18 days. Together they complete it in?",
+  "options":["6.2 days","7.2 days","8.2 days","9.2 days"],
+  "answer":"7.2 days"
+},
+{
+  "question":"A train covers 450 km in 5 hours. Its speed is?",
+  "options":["80 km/h","85 km/h","90 km/h","95 km/h"],
+  "answer":"90 km/h"
+},
+{
+  "question":"The average of 12 numbers is 25. What is their total sum?",
+  "options":["250","275","300","325"],
+  "answer":"300"
+},
+{
+  "question":"Simple interest on ₹8000 at 8% per annum for 2 years is?",
+  "options":["₹1080","₹1180","₹1280","₹1380"],
+  "answer":"₹1280"
+},
+{
+  "question":"A sum of ₹5000 amounts to ₹6050 in 2 years at compound interest. What is the annual rate?",
+  "options":["8%","10%","12%","15%"],
+  "answer":"10%"
+},
+{
+  "question":"If 24 workers can complete a work in 15 days, how many workers are needed to complete it in 9 days?",
+  "options":["36","38","40","42"],
+  "answer":"40"
+},
+{
+  "question":"What is 62.5% of 160?",
+  "options":["90","95","100","105"],
+  "answer":"100"
+},
+{
+  "question":"A trader gains 20% by selling an article for ₹720. Cost price is?",
+  "options":["₹580","₹600","₹620","₹640"],
+  "answer":"₹600"
+},
+{
+  "question":"The average age of 8 students is 16 years. What is their total age?",
+  "options":["118","128","138","148"],
+  "answer":"128"
+},
+{
+  "question":"A train running at 72 km/h crosses a platform in 20 seconds. Distance covered is?",
+  "options":["360 m","400 m","420 m","450 m"],
+  "answer":"400 m"
+},
+{
+  "question":"A can do a work in 24 days, B in 12 days. Together they can do it in?",
+  "options":["6 days","7 days","8 days","9 days"],
+  "answer":"8 days"
+},
+{
+  "question":"The ratio of income to savings is 5:1. If income is ₹30000, savings are?",
+  "options":["₹5000","₹6000","₹7000","₹8000"],
+  "answer":"₹6000"
+},
+{
+  "question":"What is 18% of 2500?",
+  "options":["400","425","450","475"],
+  "answer":"450"
+},
+{
+  "question":"A product marked ₹2500 is sold at 20% discount. Selling price is?",
+  "options":["₹1800","₹1900","₹2000","₹2100"],
+  "answer":"₹2000"
+},
+{
+  "question":"The average of 20 consecutive natural numbers from 1 to 20 is?",
+  "options":["10","10.5","11","11.5"],
+  "answer":"10.5"
+},
+{
+  "question":"A car travels 300 km in 4 hours. Its average speed is?",
+  "options":["70 km/h","75 km/h","80 km/h","85 km/h"],
+  "answer":"75 km/h"
+},
+{
+  "question":"Simple interest on ₹6000 at 5% for 4 years is?",
+  "options":["₹1000","₹1100","₹1200","₹1300"],
+  "answer":"₹1200"
+},
+{
+  "question":"A sum doubles itself in 10 years at simple interest. Rate of interest is?",
+  "options":["8%","10%","12%","15%"],
+  "answer":"10%"
+},
+{
+  "question":"If A:B = 2:3 and B:C = 4:5, then A:B:C equals?",
+  "options":["8:12:15","6:9:12","4:6:10","2:3:5"],
+  "answer":"8:12:15"
+},
+{
+  "question":"A train 180 m long crosses a pole in 9 seconds. Speed is?",
+  "options":["18 m/s","20 m/s","22 m/s","24 m/s"],
+  "answer":"20 m/s"
+},
+{
+  "question":"The average of five numbers is 32. If four numbers are 28, 30, 35 and 37, the fifth number is?",
+  "options":["28","30","32","35"],
+  "answer":"30"
+},
+{
+  "question":"A person spends 75% of his income. If his income is ₹40000, savings are?",
+  "options":["₹8000","₹9000","₹10000","₹12000"],
+  "answer":"₹10000"
+}
+]

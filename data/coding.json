@@ -1,0 +1,253 @@
+[
+  {
+    "question":"Which HTML tag is used to create a hyperlink?",
+    "options":["<link>","<a>","<href>","<url>"],
+    "answer":"<a>"
+  },
+  {
+    "question":"Which CSS property is used to change text color?",
+    "options":["font-color","text-color","color","foreground"],
+    "answer":"color"
+  },
+  {
+    "question":"Which keyword is used to declare a variable in JavaScript?",
+    "options":["var","int","string","define"],
+    "answer":"var"
+  },
+  {
+    "question":"What is the output of typeof null in JavaScript?",
+    "options":["null","object","undefined","number"],
+    "answer":"object"
+  },
+  {
+    "question":"Which company developed JavaScript?",
+    "options":["Microsoft","Sun Microsystems","Netscape","Oracle"],
+    "answer":"Netscape"
+  },
+  {
+    "question":"Which method converts JSON string to object?",
+    "options":["JSON.parse()","JSON.stringify()","JSON.convert()","JSON.object()"],
+    "answer":"JSON.parse()"
+  },
+  {
+    "question":"Which SQL command is used to retrieve data?",
+    "options":["GET","FETCH","SELECT","SHOW"],
+    "answer":"SELECT"
+  },
+  {
+    "question":"What does SQL stand for?",
+    "options":["Structured Query Language","Simple Query Language","System Query Language","Standard Query Language"],
+    "answer":"Structured Query Language"
+  },
+  {
+    "question":"Which SQL clause is used to filter records?",
+    "options":["SORT BY","WHERE","ORDER","GROUP"],
+    "answer":"WHERE"
+  },
+  {
+    "question":"Which SQL command removes all records but keeps the table?",
+    "options":["DELETE","DROP","REMOVE","TRUNCATE"],
+    "answer":"TRUNCATE"
+  },
+  {
+    "question":"What is the full form of DBMS?",
+    "options":["Database Management System","Data Backup Management System","Digital Base Management System","Database Main System"],
+    "answer":"Database Management System"
+  },
+  {
+    "question":"Which key uniquely identifies a record in a table?",
+    "options":["Foreign Key","Primary Key","Candidate Key","Unique Key"],
+    "answer":"Primary Key"
+  },
+  {
+    "question":"Which normal form removes partial dependency?",
+    "options":["1NF","2NF","3NF","BCNF"],
+    "answer":"2NF"
+  },
+  {
+    "question":"What is encapsulation in OOP?",
+    "options":["Inheritance","Wrapping data and methods together","Polymorphism","Abstraction"],
+    "answer":"Wrapping data and methods together"
+  },
+  {
+    "question":"Which OOP concept allows code reuse?",
+    "options":["Polymorphism","Inheritance","Abstraction","Encapsulation"],
+    "answer":"Inheritance"
+  },
+  {
+    "question":"Which OOP concept hides implementation details?",
+    "options":["Abstraction","Inheritance","Class","Object"],
+    "answer":"Abstraction"
+  },
+  {
+    "question":"What is Node.js?",
+    "options":["Database","JavaScript Runtime","CSS Framework","IDE"],
+    "answer":"JavaScript Runtime"
+  },
+  {
+    "question":"Which module is used to create a server in Node.js?",
+    "options":["http","server","net","url"],
+    "answer":"http"
+  },
+  {
+    "question":"Which command initializes a Node.js project?",
+    "options":["node init","npm start","npm init","node start"],
+    "answer":"npm init"
+  },
+  {
+    "question":"Which symbol is used for comments in JavaScript?",
+    "options":["<!-- -->","//","##","**"],
+    "answer":"//"
+  },
+  {
+    "question":"Which array method adds an element to the end?",
+    "options":["push()","pop()","shift()","unshift()"],
+    "answer":"push()"
+  },
+  {
+    "question":"Which method removes the last element of an array?",
+    "options":["shift()","delete()","pop()","remove()"],
+    "answer":"pop()"
+  },
+  {
+    "question":"Which HTML element is used for the largest heading?",
+    "options":["<heading>","<h6>","<h1>","<head>"],
+    "answer":"<h1>"
+  },
+  {
+    "question":"Which CSS property controls the size of text?",
+    "options":["font-style","font-weight","font-size","text-size"],
+    "answer":"font-size"
+  },
+  {
+    "question":"Which JavaScript function displays data in console?",
+    "options":["print()","display()","console.log()","show()"],
+    "answer":"console.log()"
+  }
+  ,
+{
+  "question":"Which JavaScript keyword declares a block-scoped variable?",
+  "options":["var","let","const","Both let and const"],
+  "answer":"Both let and const"
+},
+{
+  "question":"Which operator is used for strict equality in JavaScript?",
+  "options":["=","==","===","!="],
+  "answer":"==="
+},
+{
+  "question":"What will '2' + 2 return in JavaScript?",
+  "options":["4","22","NaN","undefined"],
+  "answer":"22"
+},
+{
+  "question":"Which function converts a string to an integer?",
+  "options":["parseInt()","toString()","NumberToInt()","convertInt()"],
+  "answer":"parseInt()"
+},
+{
+  "question":"Which HTML tag is used to insert an image?",
+  "options":["<image>","<img>","<pic>","<src>"],
+  "answer":"<img>"
+},
+{
+  "question":"Which attribute specifies the image path in HTML?",
+  "options":["link","path","href","src"],
+  "answer":"src"
+},
+{
+  "question":"Which CSS property is used to make text bold?",
+  "options":["font-style","font-weight","text-bold","weight"],
+  "answer":"font-weight"
+},
+{
+  "question":"Which CSS property changes the background color?",
+  "options":["color","background","background-color","bgcolor"],
+  "answer":"background-color"
+},
+{
+  "question":"What does DOM stand for?",
+  "options":["Document Object Model","Data Object Model","Document Oriented Model","Dynamic Object Model"],
+  "answer":"Document Object Model"
+},
+{
+  "question":"Which JavaScript event occurs when a button is clicked?",
+  "options":["onchange","onmouseover","onclick","onload"],
+  "answer":"onclick"
+},
+{
+  "question":"Which SQL statement is used to insert new data?",
+  "options":["ADD","INSERT INTO","UPDATE","APPEND"],
+  "answer":"INSERT INTO"
+},
+{
+  "question":"Which SQL statement modifies existing data?",
+  "options":["CHANGE","MODIFY","UPDATE","ALTER"],
+  "answer":"UPDATE"
+},
+{
+  "question":"Which SQL command removes a table completely?",
+  "options":["DELETE","REMOVE","DROP","TRUNCATE"],
+  "answer":"DROP"
+},
+{
+  "question":"Which SQL function returns the total number of rows?",
+  "options":["SUM()","COUNT()","TOTAL()","ROWS()"],
+  "answer":"COUNT()"
+},
+{
+  "question":"What is a Foreign Key?",
+  "options":["Unique identifier","Link between two tables","Primary key duplicate","Index field"],
+  "answer":"Link between two tables"
+},
+{
+  "question":"Which JOIN returns matching records from both tables?",
+  "options":["LEFT JOIN","RIGHT JOIN","INNER JOIN","FULL JOIN"],
+  "answer":"INNER JOIN"
+},
+{
+  "question":"Which HTTP method is used to create data?",
+  "options":["GET","POST","PUT","DELETE"],
+  "answer":"POST"
+},
+{
+  "question":"Which Express.js method defines a GET route?",
+  "options":["app.route()","app.get()","app.fetch()","app.request()"],
+  "answer":"app.get()"
+},
+{
+  "question":"Which package manager comes with Node.js?",
+  "options":["yarn","npm","composer","pip"],
+  "answer":"npm"
+},
+{
+  "question":"Which file contains project dependencies in Node.js?",
+  "options":["server.js","dependencies.json","package.json","node.json"],
+  "answer":"package.json"
+},
+{
+  "question":"What is an Object in JavaScript?",
+  "options":["Collection of values","Collection of key-value pairs","Array","Function"],
+  "answer":"Collection of key-value pairs"
+},
+{
+  "question":"Which OOP concept allows one interface with many forms?",
+  "options":["Inheritance","Abstraction","Encapsulation","Polymorphism"],
+  "answer":"Polymorphism"
+},
+{
+  "question":"Which keyword creates a class in JavaScript?",
+  "options":["function","object","class","new"],
+  "answer":"class"
+},
+{
+  "question":"Which keyword creates an object from a class?",
+  "options":["create","new","object","instance"],
+  "answer":"new"
+},
+{
+  "question":"Which method converts an object to a JSON string?",
+  "options":["JSON.parse()","JSON.convert()","JSON.stringify()","JSON.object()"],
+  "answer":"JSON.stringify()"
+}
+]

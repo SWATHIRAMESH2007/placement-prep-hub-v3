@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1781084749997,
+    "name": "swathi",
+    "email": "swathi@gmail.com",
+    "password": "swathi@2024",
+    "testsTaken": 2,
+    "highestScore": 3,
+    "totalScore": 4,
+    "averageScore": "2.0"
+  },
+  {
+    "id": 1781111298491,
+    "name": "Ilakkiya R",
+    "email": "ilakkiyarameshbabu27@gmail.com",
+    "password": "ilakkiya27",
+    "testsTaken": 1,
+    "highestScore": 19,
+    "totalScore": 19,
+    "averageScore": "19.0"
+  }
+]

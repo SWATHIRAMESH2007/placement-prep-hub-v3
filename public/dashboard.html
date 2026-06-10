@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard - Placement Prep Hub</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f7fb;
+}
+
+.navbar{
+background:#1d4ed8;
+color:white;
+padding:18px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.navbar h1{
+font-size:28px;
+}
+
+.navbar button{
+padding:10px 18px;
+border:none;
+border-radius:8px;
+background:white;
+color:#1d4ed8;
+font-weight:bold;
+cursor:pointer;
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:30px auto;
+}
+
+.welcome{
+background:linear-gradient(135deg,#2563eb,#1e40af);
+color:white;
+padding:40px;
+border-radius:20px;
+margin-bottom:30px;
+}
+
+.welcome h2{
+font-size:35px;
+margin-bottom:10px;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+margin-bottom:40px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:18px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+
+.card h3{
+font-size:20px;
+margin-bottom:15px;
+color:#555;
+}
+
+.card p{
+font-size:32px;
+font-weight:bold;
+color:#1d4ed8;
+}
+
+.sections{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.section-card{
+background:white;
+padding:35px 25px;
+border-radius:20px;
+text-align:center;
+cursor:pointer;
+transition:0.3s;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.section-card:hover{
+transform:translateY(-5px);
+}
+
+.section-card h2{
+font-size:28px;
+margin-bottom:15px;
+}
+
+.section-card p{
+color:#666;
+margin-bottom:20px;
+}
+
+.section-card button{
+padding:12px 22px;
+border:none;
+border-radius:10px;
+background:#2563eb;
+color:white;
+font-size:16px;
+cursor:pointer;
+}
+
+.footer-space{
+height:40px;
+}
+
+</style>
+</head>
+
+<body>
+
+<script>
+
+const user =
+JSON.parse(
+localStorage.getItem("user")
+);
+
+if(!user){
+window.location = "login.html";
+}
+
+</script>
+
+<div class="navbar">
+
+<h1>Placement Prep Hub</h1>
+
+<button onclick="logout()">
+Logout
+</button>
+
+</div>
+
+<div class="container">
+
+<div class="welcome">
+
+<h2>
+Welcome,
+<span id="username"></span> 👋
+</h2>
+
+<p>
+Prepare for placements with aptitude,
+reasoning, verbal, coding and interview practice.
+</p>
+
+</div>
+
+<div class="stats">
+
+<div class="card">
+<h3>Tests Taken</h3>
+<p id="testsTaken">0</p>
+</div>
+
+<div class="card">
+<h3>Highest Score</h3>
+<p id="highestScore">0</p>
+</div>
+
+<div class="card">
+<h3>Average Score</h3>
+<p id="averageScore">0</p>
+</div>
+
+</div>
+
+<div class="sections">
+
+<div class="section-card">
+
+<h2>📊</h2>
+
+<h3>Aptitude</h3>
+
+<p>
+Practice quantitative aptitude questions.
+</p>
+
+<button onclick="goTo('aptitude.html')">
+Start Test
+</button>
+
+</div>
+
+<div class="section-card">
+
+<h2>🧠</h2>
+
+<h3>Reasoning</h3>
+
+<p>
+Improve logical and analytical thinking.
+</p>
+
+<button onclick="goTo('reasoning.html')">
+Start Test
+</button>
+
+</div>
+
+<div class="section-card">
+
+<h2>📝</h2>
+
+<h3>Verbal</h3>
+
+<p>
+Practice grammar and verbal ability.
+</p>
+
+<button onclick="goTo('verbal.html')">
+Start Test
+</button>
+
+</div>
+
+<div class="section-card">
+
+<h2>💻</h2>
+
+<h3>Coding</h3>
+
+<p>
+Practice programming MCQs and concepts.
+</p>
+
+<button onclick="goTo('coding.html')">
+Start Test
+</button>
+
+</div>
+
+<div class="section-card">
+
+<h2>🎤</h2>
+
+<h3>HR Interview</h3>
+
+<p>
+Practice common HR interview questions.
+</p>
+
+<button onclick="goTo('interview.html')">
+Open
+</button>
+
+</div>
+
+<div class="section-card">
+
+<h2>🏆</h2>
+
+<h3>Leaderboard</h3>
+
+<p>
+Check top performers and rankings.
+</p>
+
+<button onclick="goTo('leaderboard.html')">
+View
+</button>
+
+</div>
+
+<div class="section-card">
+
+<h2>👤</h2>
+
+<h3>Profile</h3>
+
+<p>
+View your scores and performance.
+</p>
+
+<button onclick="goTo('profile.html')">
+Open
+</button>
+
+</div>
+
+</div>
+
+<div class="footer-space"></div>
+
+</div>
+
+<script>
+
+
+loadProfile();
+
+async function loadProfile(){
+
+const res = await fetch(
+`/api/user/${user.email}`
+);
+
+const data = await res.json();
+
+if(data.success){
+
+const latestUser = data.user;
+
+localStorage.setItem(
+"user",
+JSON.stringify(latestUser)
+);
+
+document.getElementById("username")
+.innerText = latestUser.name;
+
+document.getElementById("testsTaken")
+.innerText =
+latestUser.testsTaken || 0;
+
+document.getElementById("highestScore")
+.innerText =
+latestUser.highestScore || 0;
+
+document.getElementById("averageScore")
+.innerText =
+latestUser.averageScore || 0;
+
+}
+
+}
+
+function goTo(page){
+
+window.location = page;
+
+}
+
+function logout(){
+
+localStorage.removeItem("user");
+
+window.location = "login.html";
+
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Verbal Test</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="dashboard-container">
+
+<div class="welcome-card">
+<h1>Verbal Test</h1>
+
+<h3 id="timer">
+20:00
+</h3>
+
+<h3 id="progress">
+Question 1 / 20
+</h3>
+
+</div>
+
+<div class="welcome-card">
+
+<h2 id="question">
+Loading...
+</h2>
+
+<div id="options"></div>
+
+<br>
+
+<button onclick="prevQuestion()">
+Previous
+</button>
+
+<button onclick="nextQuestion()">
+Next
+</button>
+
+<button onclick="submitTest()">
+Submit Test
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+let questions=[];
+let current=0;
+let answers={};
+
+async function loadQuestions(){
+
+const response =
+await fetch(
+"/api/verbal-test"
+);
+
+questions =
+await response.json();
+
+showQuestion();
+
+}
+
+function showQuestion(){
+
+const q =
+questions[current];
+
+document.getElementById(
+"progress"
+).innerText =
+`Question ${current+1} / ${questions.length}`;
+
+document.getElementById(
+"question"
+).innerText =
+q.question;
+
+let html="";
+
+q.options.forEach(option=>{
+
+html += `
+<label>
+<input
+type="radio"
+name="answer"
+value="${option}"
+${answers[current]===option?"checked":""}
+>
+${option}
+</label>
+<br><br>
+`;
+
+});
+
+document.getElementById(
+"options"
+).innerHTML =
+html;
+
+}
+
+document.addEventListener(
+"change",
+e=>{
+
+if(
+e.target.name==="answer"
+){
+
+answers[current]=
+e.target.value;
+
+}
+
+}
+);
+
+function nextQuestion(){
+
+if(current <
+questions.length-1){
+
+current++;
+
+showQuestion();
+
+}
+
+}
+
+function prevQuestion(){
+
+if(current>0){
+
+current--;
+
+showQuestion();
+
+}
+
+}
+
+let timeLeft=1200;
+
+setInterval(()=>{
+
+timeLeft--;
+
+let minutes=
+Math.floor(timeLeft/60);
+
+let seconds=
+timeLeft%60;
+
+document.getElementById(
+"timer"
+).innerText =
+`${minutes}:${seconds
+.toString()
+.padStart(2,"0")}`;
+
+if(timeLeft<=0){
+
+submitTest();
+
+}
+
+},1000);
+
+async function submitTest(){
+
+let score=0;
+
+questions.forEach(
+(q,index)=>{
+
+if(
+answers[index]===
+q.answer
+){
+
+score++;
+
+}
+
+}
+);
+
+localStorage.setItem(
+"lastScore",
+score
+);
+
+const user =
+JSON.parse(
+localStorage.getItem(
+"user"
+)
+);
+
+if(user){
+
+await fetch(
+"/api/save-score",
+{
+method:"POST",
+headers:{
+"Content-Type":
+"application/json"
+},
+body:JSON.stringify({
+email:user.email,
+score
+})
+}
+);
+
+}
+
+window.location=
+"result.html";
+
+}
+
+loadQuestions();
+
+</script>
+
+</body>
+</html>

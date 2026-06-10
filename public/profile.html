@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile</title>
+
+<style>
+
+body{
+font-family:Arial,sans-serif;
+background:#f4f7fb;
+margin:0;
+}
+
+.navbar{
+background:#1d4ed8;
+color:white;
+padding:18px 30px;
+font-size:24px;
+font-weight:bold;
+}
+
+.container{
+max-width:800px;
+margin:40px auto;
+}
+
+.profile-card{
+background:white;
+padding:40px;
+border-radius:20px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.profile-card h1{
+text-align:center;
+margin-bottom:30px;
+}
+
+.info{
+margin-bottom:20px;
+}
+
+.info h3{
+margin-bottom:5px;
+color:#555;
+}
+
+.info p{
+font-size:20px;
+font-weight:bold;
+color:#1d4ed8;
+}
+
+.buttons{
+margin-top:30px;
+display:flex;
+gap:15px;
+}
+
+button{
+padding:12px 20px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:16px;
+}
+
+.dashboard-btn{
+background:#2563eb;
+color:white;
+}
+
+.logout-btn{
+background:#ef4444;
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="navbar">
+Placement Prep Hub V3
+</div>
+
+<div class="container">
+
+<div class="profile-card">
+
+<h1>👤 My Profile</h1>
+
+<div class="info">
+<h3>Name</h3>
+<p id="name">Loading...</p>
+</div>
+
+<div class="info">
+<h3>Email</h3>
+<p id="email">Loading...</p>
+</div>
+
+<div class="info">
+<h3>Tests Taken</h3>
+<p id="testsTaken">0</p>
+</div>
+
+<div class="info">
+<h3>Highest Score</h3>
+<p id="highestScore">0</p>
+</div>
+
+<div class="info">
+<h3>Average Score</h3>
+<p id="averageScore">0</p>
+</div>
+
+<div class="buttons">
+
+<button
+class="dashboard-btn"
+onclick="window.location='dashboard.html'">
+⬅ Dashboard
+</button>
+
+<button
+class="logout-btn"
+onclick="logout()">
+🚪 Logout
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<script>
+
+const user =
+JSON.parse(
+localStorage.getItem("user")
+);
+
+if(!user){
+window.location="login.html";
+}
+
+loadProfile();
+
+async function loadProfile(){
+
+const res =
+await fetch(
+`/api/user/${user.email}`
+);
+
+const data =
+await res.json();
+
+if(data.success){
+
+const latestUser =
+data.user;
+
+localStorage.setItem(
+"user",
+JSON.stringify(latestUser)
+);
+
+document.getElementById("name")
+.innerText =
+latestUser.name;
+
+document.getElementById("email")
+.innerText =
+latestUser.email;
+
+document.getElementById("testsTaken")
+.innerText =
+latestUser.testsTaken || 0;
+
+document.getElementById("highestScore")
+.innerText =
+latestUser.highestScore || 0;
+
+document.getElementById("averageScore")
+.innerText =
+latestUser.averageScore || 0;
+
+}
+
+}
+
+function logout(){
+
+localStorage.removeItem("user");
+
+window.location =
+"login.html";
+
+}
+
+</script>
+
+</body>
+</html>

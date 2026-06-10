@@ -1,0 +1,42 @@
+[
+  {
+    "question":"Tell me about yourself",
+    "answer":"Introduce yourself briefly, mention education, skills, projects and career goals."
+  },
+  {
+    "question":"Why should we hire you?",
+    "answer":"Highlight your skills, strengths and willingness to learn."
+  },
+  {
+    "question":"What are your strengths?",
+    "answer":"Mention technical skills, communication, teamwork and problem-solving."
+  },
+  {
+    "question":"What are your weaknesses?",
+    "answer":"Mention a genuine weakness and how you are improving it."
+  },
+  {
+    "question":"Where do you see yourself in 5 years?",
+    "answer":"Talk about career growth, learning and leadership goals."
+  },
+  {
+    "question":"Why do you want to join our company?",
+    "answer":"Discuss company reputation, growth opportunities and alignment with your goals."
+  },
+  {
+    "question":"Describe a challenging situation you faced.",
+    "answer":"Use the STAR method: Situation, Task, Action, Result."
+  },
+  {
+    "question":"Are you willing to relocate?",
+    "answer":"Express flexibility if applicable."
+  },
+  {
+    "question":"How do you handle pressure?",
+    "answer":"Explain planning, prioritization and staying calm."
+  },
+  {
+    "question":"Do you have any questions for us?",
+    "answer":"Ask about training, growth opportunities or team structure."
+  }
+]

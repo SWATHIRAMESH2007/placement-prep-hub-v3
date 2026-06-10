@@ -1,0 +1,253 @@
+[
+  {
+    "question":"Choose the synonym of 'Abundant'.",
+    "options":["Scarce","Plentiful","Rare","Limited"],
+    "answer":"Plentiful"
+  },
+  {
+    "question":"Choose the antonym of 'Ancient'.",
+    "options":["Old","Historic","Modern","Traditional"],
+    "answer":"Modern"
+  },
+  {
+    "question":"Identify the correctly spelled word.",
+    "options":["Accomodation","Accommodation","Acommodation","Accommadation"],
+    "answer":"Accommodation"
+  },
+  {
+    "question":"Choose the synonym of 'Rapid'.",
+    "options":["Slow","Fast","Lazy","Weak"],
+    "answer":"Fast"
+  },
+  {
+    "question":"Choose the antonym of 'Expand'.",
+    "options":["Increase","Stretch","Contract","Grow"],
+    "answer":"Contract"
+  },
+  {
+    "question":"Fill in the blank: She _____ to school every day.",
+    "options":["go","goes","going","gone"],
+    "answer":"goes"
+  },
+  {
+    "question":"Choose the correct sentence.",
+    "options":["He don't like coffee.","He doesn't likes coffee.","He doesn't like coffee.","He not like coffee."],
+    "answer":"He doesn't like coffee."
+  },
+  {
+    "question":"Choose the synonym of 'Brave'.",
+    "options":["Cowardly","Fearful","Courageous","Weak"],
+    "answer":"Courageous"
+  },
+  {
+    "question":"Choose the antonym of 'Generous'.",
+    "options":["Kind","Helpful","Selfish","Friendly"],
+    "answer":"Selfish"
+  },
+  {
+    "question":"Find the error: 'She have completed her assignment.'",
+    "options":["She","have","completed","assignment"],
+    "answer":"have"
+  },
+  {
+    "question":"Choose the synonym of 'Intelligent'.",
+    "options":["Smart","Dull","Slow","Weak"],
+    "answer":"Smart"
+  },
+  {
+    "question":"Choose the antonym of 'Victory'.",
+    "options":["Success","Achievement","Defeat","Win"],
+    "answer":"Defeat"
+  },
+  {
+    "question":"Fill in the blank: I have been waiting _____ two hours.",
+    "options":["since","for","from","at"],
+    "answer":"for"
+  },
+  {
+    "question":"Choose the correct spelling.",
+    "options":["Definately","Definitely","Definatly","Definetly"],
+    "answer":"Definitely"
+  },
+  {
+    "question":"Choose the synonym of 'Essential'.",
+    "options":["Necessary","Optional","Unimportant","Minor"],
+    "answer":"Necessary"
+  },
+  {
+    "question":"Choose the antonym of 'Optimistic'.",
+    "options":["Positive","Hopeful","Pessimistic","Confident"],
+    "answer":"Pessimistic"
+  },
+  {
+    "question":"Fill in the blank: The train arrived _____ time.",
+    "options":["in","on","at","for"],
+    "answer":"on"
+  },
+  {
+    "question":"Choose the correct sentence.",
+    "options":["Each student have a book.","Each student has a book.","Each students has a book.","Each student having a book."],
+    "answer":"Each student has a book."
+  },
+  {
+    "question":"Choose the synonym of 'Benevolent'.",
+    "options":["Kind","Cruel","Harsh","Strict"],
+    "answer":"Kind"
+  },
+  {
+    "question":"Choose the antonym of 'Transparent'.",
+    "options":["Clear","Visible","Opaque","Bright"],
+    "answer":"Opaque"
+  },
+  {
+    "question":"Find the error: 'Neither of the boys are present today.'",
+    "options":["Neither","boys","are","today"],
+    "answer":"are"
+  },
+  {
+    "question":"Choose the synonym of 'Fragile'.",
+    "options":["Strong","Delicate","Hard","Rigid"],
+    "answer":"Delicate"
+  },
+  {
+    "question":"Choose the antonym of 'Permanent'.",
+    "options":["Lasting","Temporary","Stable","Fixed"],
+    "answer":"Temporary"
+  },
+  {
+    "question":"Fill in the blank: He is good _____ mathematics.",
+    "options":["at","on","for","with"],
+    "answer":"at"
+  },
+  {
+    "question":"Choose the correct spelling.",
+    "options":["Recieve","Receive","Receeve","Receve"],
+    "answer":"Receive"
+  }
+  ,
+{
+  "question":"Choose the synonym of 'Diligent'.",
+  "options":["Lazy","Hardworking","Careless","Weak"],
+  "answer":"Hardworking"
+},
+{
+  "question":"Choose the antonym of 'Scarcity'.",
+  "options":["Lack","Shortage","Abundance","Need"],
+  "answer":"Abundance"
+},
+{
+  "question":"Choose the correct sentence.",
+  "options":["She has went home.","She has gone home.","She have gone home.","She gone home."],
+  "answer":"She has gone home."
+},
+{
+  "question":"Fill in the blank: The manager insisted _____ checking the report.",
+  "options":["on","in","at","for"],
+  "answer":"on"
+},
+{
+  "question":"Choose the synonym of 'Obtain'.",
+  "options":["Lose","Acquire","Forget","Destroy"],
+  "answer":"Acquire"
+},
+{
+  "question":"Choose the antonym of 'Flexible'.",
+  "options":["Adaptable","Rigid","Soft","Elastic"],
+  "answer":"Rigid"
+},
+{
+  "question":"Find the error: 'One of my friends have joined the company.'",
+  "options":["One","friends","have","company"],
+  "answer":"have"
+},
+{
+  "question":"Choose the correct spelling.",
+  "options":["Occasion","Ocassion","Occassion","Ocaasion"],
+  "answer":"Occasion"
+},
+{
+  "question":"Choose the synonym of 'Accurate'.",
+  "options":["Exact","Wrong","Rough","Careless"],
+  "answer":"Exact"
+},
+{
+  "question":"Choose the antonym of 'Expand'.",
+  "options":["Grow","Stretch","Reduce","Increase"],
+  "answer":"Reduce"
+},
+{
+  "question":"Fill in the blank: We are looking forward _____ meeting you.",
+  "options":["for","to","at","on"],
+  "answer":"to"
+},
+{
+  "question":"Choose the correct sentence.",
+  "options":["Neither of the answers are correct.","Neither of the answers is correct.","Neither answers are correct.","Neither answer are correct."],
+  "answer":"Neither of the answers is correct."
+},
+{
+  "question":"Choose the synonym of 'Hostile'.",
+  "options":["Friendly","Aggressive","Kind","Helpful"],
+  "answer":"Aggressive"
+},
+{
+  "question":"Choose the antonym of 'Include'.",
+  "options":["Contain","Add","Exclude","Insert"],
+  "answer":"Exclude"
+},
+{
+  "question":"Find the error: 'The news are very interesting.'",
+  "options":["The","news","are","interesting"],
+  "answer":"are"
+},
+{
+  "question":"Choose the correct spelling.",
+  "options":["Seperate","Separate","Separate","Seperete"],
+  "answer":"Separate"
+},
+{
+  "question":"Choose the synonym of 'Brief'.",
+  "options":["Short","Long","Detailed","Extended"],
+  "answer":"Short"
+},
+{
+  "question":"Choose the antonym of 'Maximum'.",
+  "options":["Highest","Greatest","Minimum","Top"],
+  "answer":"Minimum"
+},
+{
+  "question":"Fill in the blank: He succeeded _____ hard work.",
+  "options":["because","through","from","over"],
+  "answer":"through"
+},
+{
+  "question":"Choose the correct sentence.",
+  "options":["Everybody have completed the task.","Everybody has completed the task.","Everybody completed task.","Everybody have complete task."],
+  "answer":"Everybody has completed the task."
+},
+{
+  "question":"Choose the synonym of 'Vast'.",
+  "options":["Huge","Tiny","Narrow","Short"],
+  "answer":"Huge"
+},
+{
+  "question":"Choose the antonym of 'Accept'.",
+  "options":["Receive","Approve","Reject","Allow"],
+  "answer":"Reject"
+},
+{
+  "question":"Find the error: 'He do not know the answer.'",
+  "options":["He","do","know","answer"],
+  "answer":"do"
+},
+{
+  "question":"Choose the correct spelling.",
+  "options":["Environment","Enviroment","Environement","Enviornment"],
+  "answer":"Environment"
+},
+{
+  "question":"Choose the synonym of 'Prosper'.",
+  "options":["Fail","Decline","Succeed","Reduce"],
+  "answer":"Succeed"
+}
+]

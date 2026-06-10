@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Certificate</title>
+
+<style>
+
+body{
+margin:0;
+padding:0;
+background:#f4f7fb;
+font-family:Arial,sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+.certificate{
+width:900px;
+background:white;
+border:12px solid #2563eb;
+padding:50px;
+text-align:center;
+box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+h1{
+font-size:50px;
+color:#2563eb;
+margin-bottom:10px;
+}
+
+h2{
+font-size:35px;
+margin:20px 0;
+}
+
+.name{
+font-size:45px;
+font-weight:bold;
+color:#1d4ed8;
+margin:30px 0;
+text-transform:uppercase;
+}
+
+.score{
+font-size:28px;
+margin:20px 0;
+}
+
+.date{
+margin-top:40px;
+font-size:20px;
+}
+
+button{
+margin-top:30px;
+padding:12px 20px;
+border:none;
+border-radius:8px;
+background:#2563eb;
+color:white;
+cursor:pointer;
+font-size:16px;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="certificate">
+
+<h1>🏅 Certificate of Achievement</h1>
+
+<h2>Placement Prep Hub V3</h2>
+
+<p>This certificate is proudly presented to</p>
+
+<div class="name" id="name">
+Student
+</div>
+
+<p>For successfully completing the Placement Test</p>
+
+<div class="score" id="score">
+Score: 0 / 20
+</div>
+
+<div class="score" id="percentage">
+Percentage: 0%
+</div>
+
+<div class="date" id="date"></div>
+
+<button onclick="window.print()">
+🖨 Print Certificate
+</button>
+
+<button onclick="window.location='dashboard.html'">
+🏠 Dashboard
+</button>
+
+</div>
+
+<script>
+
+const user =
+JSON.parse(
+localStorage.getItem("user")
+);
+
+const score =
+localStorage.getItem("lastScore") || 0;
+
+const percent =
+Math.round((score/20)*100);
+
+if(!user){
+window.location="login.html";
+}
+
+if(percent < 80){
+
+document.body.innerHTML = `
+<h1 style="text-align:center;">
+Certificate available only for scores above 80%
+</h1>
+`;
+
+}
+
+document.getElementById("name")
+.innerText = user.name;
+
+document.getElementById("score")
+.innerText =
+`Score: ${score} / 20`;
+
+document.getElementById("percentage")
+.innerText =
+`Percentage: ${percent}%`;
+
+document.getElementById("date")
+.innerText =
+"Date: " +
+new Date().toLocaleDateString();
+
+</script>
+
+</body>
+</html>
