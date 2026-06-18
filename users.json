@@ -18,5 +18,25 @@
     "highestScore": 19,
     "totalScore": 19,
     "averageScore": "19.0"
+  },
+  {
+    "id": 1781719732434,
+    "name": "shakthi",
+    "email": "shakthi@gmail.com",
+    "password": "shakthi",
+    "testsTaken": 1,
+    "highestScore": 16,
+    "totalScore": 16,
+    "averageScore": "16.0"
+  },
+  {
+    "id": 1781799694954,
+    "name": "john",
+    "email": "john@gmail.com",
+    "password": "john@20",
+    "testsTaken": 1,
+    "highestScore": 20,
+    "totalScore": 20,
+    "averageScore": "20.0"
   }
 ]
